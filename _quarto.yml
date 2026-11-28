@@ -1,0 +1,91 @@
+project:
+  type: book
+  resources:
+    # Standalone training deliverables. Listed here so every render copies them
+    # into _book and `quarto publish` keeps them at their original URLs instead
+    # of wiping them from the branch.
+    - TUVSUD_Training_R-Spatial-for-Forest-Carbon-Verifier_07172026.pdf
+    - TUVSUD_Training_R-Spatial-for-Forest-Carbon-Verifier_07172026.docx
+
+book:
+  title: "Remote Sensing for Forest Carbon Accounting"
+  subtitle: "Applications of Lidar, Radar and Optical Data in Forest Mensuration, Landscape Monitoring and Greenhouse Gas Inventory"
+  author:
+    - name: Murphy, S
+      url: https://scholar.google.com/citations?hl=en&user=jDGq9I4AAAAJ
+      orcid: 0000-0002-1792-0351
+      email: seamusrobertmurphy@gmail.com
+  date: last-modified
+  open-graph: true
+  page-footer:
+    left: "[Source](https://github.com/seamusrobertmurphy/training-rspatial)"
+  repo-url: https://github.com/seamusrobertmurphy/training-rspatial
+  repo-branch: main
+  repo-actions: [edit, issue]
+
+  chapters:
+    - index.qmd
+    - 01-getting-started.qmd
+    - 02-vector-data.qmd
+    - 03-raster-data.qmd
+    - 04-terrain-hydrology.qmd
+    - 05-lidar-point-clouds.qmd
+    - 06-disturbance-risk.qmd
+    - 07-allometry.qmd
+    - 08-emission-factors.qmd
+    - 09-activity-data.qmd
+    - 10-baseline-modelling.qmd
+    - 11-uncertainty.qmd
+    - 12-time-series.qmd
+    - 13-spatial-patterns.qmd
+
+  appendices:
+    - A1-primers.qmd
+    - A2-automation.qmd
+    - references/index.qmd
+
+  sidebar:
+    title: "Course Contents"
+    search: true
+    style: "docked"
+    collapse-level: 2
+
+bibliography: references/references.bib
+csl: references/apa.csl
+citeproc: true
+
+number-sections: true
+
+execute:
+  error: true
+  freeze: auto
+
+format:
+  html:
+    toc: true
+    number-sections: true
+    toc-title: "**On this page**"
+    toc-location: right
+    toc-depth: 3
+    theme:
+      - styles.scss
+      - default
+    code-fold: false
+    code-tools: true
+    code-link: true
+    code-overflow: wrap
+    df-print: kable
+
+  docx:
+    toc: true
+    number-sections: true
+    highlight-style: github
+    reference-doc: ./references/style-formal.docx
+    df-print: kable
+
+engine: knitr
+
+knitr:
+  opts_chunk:
+    collapse: true
+    comment: "#>"
