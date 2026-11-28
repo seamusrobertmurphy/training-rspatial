@@ -10,37 +10,48 @@ reach a methodological question by the middle, close on a number a verifier woul
 accept, and state somewhere in the chapter what geometry the arithmetic happened
 on and what support the answer has.
 
+Amended 10 September 2026. Two chapters entered the outline, risk mapping at the
+end of part three and natural disturbance disaggregation at the end of the book,
+both briefed in `risk-and-disaggregation.md`. The pages below keep their
+4 September numbers, so chapters 14 to 17 here are 15 to 18 in the
+nineteen-chapter outline.
+
 ---
 
 ## Part one. Data
 
 ### 2. Reading Reflectance, and What an Index Can Support
 
+**Drafted 5 September 2026.** This chapter now has its own brief at
+`02-reflectance.md` and a full draft at `drafts/02-reflectance.qmd`, both of
+which supersede the page that stood here. The summary below is kept so the arc
+reads continuously.
+
 **Question.** What claim can a spectral index actually carry, and where does it
 fail without saying so?
 
-**Entry.** A sensor counts photons in a band. Leaves scatter near infrared hard
-because of the cell wall structure inside them and absorb red because chlorophyll
-does, so the contrast between two bands is a physical measurement of living
-tissue rather than a convention. Landsat 1 opened the record in 1972 and it has
-not stopped, which makes it the longest continuous measurement of the land
-surface that exists.
+**Entry.** Chlorophyll absorbs the red and leaf structure scatters the near
+infrared, so the contrast between two bands is a physical measurement of living
+tissue. Landsat 1 opened the record in 1972 and it has not stopped.
 
-**Edge.** Clear cut with regrowth has a median index of 0.79, inside the forest
-distribution, so no threshold separates two-year-old clearing from forest. The
-Sentinel-2 processing baseline offset introduced in January 2022 propagates a
-spurious difference of about 0.04 across a whole project, a third of the way to
-the low severity break before anything has happened. Surface reflectance is a
-retrieval with its own uncertainty, not a measurement.
+**Edge.** Measured on the committed Rondonia scene, the four indices rank in the
+reverse of the order projects reach for them on separating forest from clear-cut
+regrowth, the burn ratio at 0.823 balanced accuracy and the vegetation index at
+0.739, and under biomass-burning smoke on 2 September 2022 the vegetation index
+moves 0.283 on forest against the burn ratio's 0.021. The index that separates
+worst also breaks worst.
 
 **Owes the spine.** A pixel has support. A 30 metre cell and a 10 metre cell are
-not the same measurement of the same ground.
+not the same measurement of the same ground, and an atmospheric state is a
+support condition on a value in the same way a cell size is.
 
-**Sources.** `training-rspatial/03-raster-data` (Rondonia, committed), `VM0048`,
-`VT0007-deforestation-map`, `sits`.
+**Boundaries.** Chapter 2 owns one observation. Chapter 10 owns the label and the
+confusion matrix. Chapter 11 owns the difference between two dates and its
+cause. Chapter 12 owns the time axis. Anything needing a second date to make its
+point is not chapter 2.
 
-**Missing.** The preprocessing chain in front of the committed product. Sensors,
-atmospheric correction, cloud masking, compositing.
+**Sources.** `03-raster-data` (retires on promotion), `data/rondonia_s2_*`,
+Murphy et al. (2026), `woolly-adelgid-signatures`, VM0048, VT0007.
 
 ---
 
@@ -226,9 +237,26 @@ it has already seen; blockCV 4.0-0, CRAN 20 August 2026, is the fix.
 separate, and the final chapter returns to it.
 
 **Sources.** `acr-remote-sensing-demo`, `enhanced-forest-inventory-full-pipeline`,
-`enhanced-forest-inventory-model-assessment`, `blockCV`.
+`enhanced-forest-inventory-model-assessment`, `blockCV`, and from 6 September
+2026 the plot-to-metric modelling moved out of chapter 4.
 
-**Missing.** New chapter. Source material is unusually complete.
+**Amended 6 September 2026.** All plot-to-metric modelling now lives here.
+Chapter 4 ends at the height metric and hands over. The reason is that part four
+of `lidar-forestry` builds its model on simulated plot data and a synthetic
+species raster, says so, and then reports cross-validated errors from it, which
+breaks the preface rule that a constructed surface carries no reported number.
+Moving the boundary fixes the defect without needing new data, shortens a long
+chapter 4, and fills the hole here, because this chapter owned calibration and
+validation and had no worked example of its own.
+
+**What this chapter now needs.** Real plots over real lidar. Three candidates in
+order. The stand-level attributes in `gisborne-forest-stocking-density`, which
+were already compared against a lidar-derived stocking density layer and are the
+closest thing in the library to a validation set. The United States Forest
+Service Forest Inventory and Analysis plots, whose coordinates are fuzzed and
+swapped, which is itself a positional accuracy lesson this book is well placed to
+teach and an empirical question worth answering either way. Or the enhanced
+forest inventory pipeline repositories, which carry a caret workflow already.
 
 ---
 
@@ -280,8 +308,7 @@ classifier, and it does not survive averaging.
 
 **Owes the spine.** A change detected at one support is not a change at another.
 
-**Sources.** `training-rspatial/06-disturbance-risk`, `public-disturbance-data`,
-`public-boundary-data`, `disturbance-checker`, `darkwoods_beetles`,
+**Sources.** `training-rspatial/06-disturbance-risk`, `disturbance-checker`, `darkwoods_beetles`,
 `woolly-adelgid-signatures`, `deep-learn-alaska-spruce-beetle`,
 `wildfire-fuel-mapping-CFFDRS-2.0`.
 
@@ -426,7 +453,7 @@ against more deforestation than the jurisdiction has.
 to project support, and the allocation is where the argument happens.
 
 **Sources.** `training-rspatial/10-baseline-modelling`, `VM0048` baseline and
-leakage, `public-jurisdictional-data`, `VT0007-deforestation-map`.
+leakage, `VT0007-deforestation-map`.
 
 **Missing.** Non-permanence risk and buffer determination. Deforestation risk
 modelling as a worked example rather than an aside.
@@ -455,8 +482,7 @@ design-based against model-based inference, citing Pebesma's chapter on
 statistical modelling.
 
 **Sources.** `training-rspatial/11-uncertainty`, `uncertainty/04-monte-carlo`,
-`TREES-monte-carlo-app`, `TREES-demo-repository`, `area-verification`,
-`verra-tasks1-2`, `sop-library`.
+`TREES-monte-carlo-app`, `TREES-demo-repository`, `verra-tasks1-2`, `sop-library`.
 
 **Missing.** ART equation numbers are out of date. The uncertainty adjustment
 factor moved from Equation 11 in TREES 2.0 to Equations 7 and 8 in TREES 3.0,
@@ -478,3 +504,33 @@ Chilwa already has a multi-date stack with a clear-observation raster.
 
 **Clearance for audit material.** Blocks chapters 1, 11 and 17, each of which
 rests on a named engagement.
+
+---
+
+## The disturbance ecology thread
+
+Added 5 September 2026 with the spine amendment. The closing message of the book
+is disturbance ecology, so the chapters that observe disturbance carry an
+obligation beyond their own result and each must hand something forward.
+
+Chapter 2 introduces the beetle and fire signatures as measurements and names the
+closing debate without attempting it. Chapter 11 dates and attributes change and
+is where a detection first becomes an event. Chapter 12 builds the cube and is
+where a series of events first becomes a trajectory. Chapter 13 admits spatial
+dependence and is where the count of observations stops being the amount of
+information. The final part asks whether the system has states, whether it moved
+between them, and whether a record of this length could tell, which is the same
+support question the book opened with, asked along the time axis.
+
+The library already holds the material for that closing. `chaos-in-beetle-outbreaks`
+reads mountain pine beetle damage across eight British Columbia regions spanning
+6.7 degrees Celsius from 1.17 million aerial survey polygons since 1961, and
+finds two period levels at 32.5 and 21.7 years whose ratio is 1.5, so a
+period-doubling cascade needing three levels in ratios near two is not
+detectable in 65 annual observations. That is the strongest support argument in
+the whole corpus and it belongs at the end of this book.
+
+One decision is open, whether the subtitle going to Elsevier names it. The
+other, whether one of the last chapters carries the dynamical-systems argument
+explicitly, was settled on 10 September 2026 when the disaggregation chapter
+entered the outline as the last chapter.
