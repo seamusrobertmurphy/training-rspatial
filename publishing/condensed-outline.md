@@ -103,6 +103,6 @@ the repository root, so there is one copy of every chapter. Render it with
 5. A model applied to earlier years has no ground plots from those years to
    check it against.
 6. Whether the emission factors chapter belongs inside the emissions subject.
+7. Additionality and net present value use no client project as an example.
 8. The case study site. The author named the Shasta County lidar site as a
    candidate.
-7. Additionality and net present value use no client project as an example.
