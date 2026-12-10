@@ -64,17 +64,23 @@ named. In his words, "that's your guiding star, is your uncertainty".
    emissions. Deep learning enters here as the method built for a time series.
    Radar is added only if the optical series is poor. Draws on chapters 12 and
    17.
-6. Risk. The risk check on the project, where an auditor samples, disturbance
-   from beetle and wildfire, seen with radar as well as optical imagery, the
-   separation of natural from human disturbance, Verra's deforestation risk
-   index, and intentional and unintentional reversals. It then takes up
-   buffer pools and feasible disturbance baselines, and how the price of a
-   buffer pool contribution can be evaluated financially and quantitatively.
-   The author placed this on 9 December 2026 in the words "that's not
-   additionality, that's risk". Draws on chapter 11, chapter 19's brief and
-   `chapter-briefs/risk-and-disaggregation.md`, which already records the
-   reversal risk rating that sets a buffer account contribution.
-7. Additionality. A short, market-informed subject. Net present value, the cost
+6. Risk. One chapter, in the order the author gave on 9 December 2026. It
+   introduces the tools of a risk check and where an auditor samples. It then
+   detects disturbance and canopy change, and follows large wildfires and
+   megafires through projects as events of potential reversal. That leads to
+   projects that cannot stay above their baseline because fire returns too
+   often, and to the cost of the buffer pool contribution, asking whether its
+   price is the right one to cover the loss. The IPCC method for separating
+   natural from human disturbance is introduced briefly, with one graph and its
+   theory. The chapter then covers the deforestation risk index of VM0048 and
+   biotic risk from beetles in a time series. In his words, the subject "really
+   tests the structure, the architecture of the data cube". The placement was
+   set in the words "that's not additionality, that's risk". Draws on chapter
+   11, chapter 19's brief and `chapter-briefs/risk-and-disaggregation.md`,
+   which already records the reversal risk rating that sets a buffer account
+   contribution.
+7. Additionality. A short, market-informed subject at the opposite end from
+   risk, asking how a financially informed project is evaluated. Net present value, the cost
    of site upkeep, timber markets, carbon credit markets and their price
    changes over the last ten years. No written material yet.
 
