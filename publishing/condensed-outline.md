@@ -17,6 +17,12 @@ The book faces towards high resolution measurement. The author's words on
 9 December 2026 were "facing more towards higher resolution measurement and kind
 of accurate forestry".
 
+## The languages
+
+The book is written in R and Python, tied to neither. Set by the author on
+9 December 2026 in the words "The book will be R and Python, so like agnostic".
+Every chunk in the chapters as they stand is R.
+
 ## The narrative
 
 The story is told by an auditor. Set by the author on 9 December 2026 in the
