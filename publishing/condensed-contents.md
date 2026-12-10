@@ -223,7 +223,7 @@ Where is the emissions figure most likely to be wrong, or to be lost?
 16. What risk does for the market, and the credit as a reliable asset. To write.
 17. Exercises
 
-## Closing. Uncertainty
+## 8. Uncertainty
 
 What is the total uncertainty, and is the inventory reproducible?
 
@@ -245,6 +245,8 @@ What is the total uncertainty, and is the inventory reproducible?
 
 Still to write.
  
+- Natural variability, and how an ecosystem swings from year to year.
 - Quality control in the field and in processing.
+- Version control.
 
 Total written, 39,499 words across eleven chapters.
