@@ -220,7 +220,7 @@ Would the carbon have been kept without the project?
 
 Still to write.
  
-- Net present value.
+- Net present value, with the price of carbon per tonne set against the price of wood over recent years.
 - Cost of site upkeep.
 - Timber markets and carbon credit markets.
 - Price changes over the last ten years.
