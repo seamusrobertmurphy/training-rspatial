@@ -80,7 +80,9 @@ named. In his words, "that's your guiding star, is your uncertainty".
    which already records the reversal risk rating that sets a buffer account
    contribution.
 7. Additionality. A short, market-informed subject at the opposite end from
-   risk, asking how a financially informed project is evaluated. Net present value, the cost
+   risk, asking how a financially informed project is evaluated. Its worked
+   example of net present value sets the price of carbon per tonne over recent
+   years against the price of wood. Net present value, the cost
    of site upkeep, timber markets, carbon credit markets and their price
    changes over the last ten years. No written material yet.
 
