@@ -17,6 +17,21 @@ The book faces towards high resolution measurement. The author's words on
 9 December 2026 were "facing more towards higher resolution measurement and kind
 of accurate forestry".
 
+## The narrative
+
+The story is told by an auditor. Set by the author on 9 December 2026 in the
+words "you verify a project by assessing its areas of greatest risk affecting
+the accuracy of those emissions". The subjects follow the order a developer
+builds the inventory, and at each one the auditor asks where the greatest risk
+to the emissions figure sits.
+
+It starts with horizontal positional accuracy, so that the allometry lines up
+with the ground, the model classifies the right area and tree height is as
+accurate as it can be. It carries through data processing, where each correction
+follows best practice so the data is not tainted. It closes on quality assurance
+and quality control, which keep the inventory free of errors and reproducible.
+Data management is out of scope.
+
 ## Developer's view
 
 The book follows the order in which a project developer builds an inventory,
