@@ -14,13 +14,13 @@ book:
     - part: "Area"
       chapters:
         - 01-positional-accuracy.qmd
-    - part: "Plots"
+    - part: "Field Measurement"
       chapters:
         - 06-plot-design.qmd
+        - 04-airborne-laser.qmd
     - part: "Biomass"
       chapters:
         - 07-allometry.qmd
-        - 04-airborne-laser.qmd
         - 09-calibration-validation.qmd
     - part: "Classification"
       chapters:

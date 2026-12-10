@@ -38,41 +38,45 @@ The book follows the order in which a project developer builds an inventory,
 from the boundary to the credit, and each step is also what a verifier checks.
 Set by the author on 9 December 2026, who called it "a full stack".
 
-## Eight subjects
+## Seven subjects
+
+Revised late on 9 December 2026 from the author's dictation. Net present value
+moved inside additionality, radar moved to risk, and the guiding measure was
+named. In his words, "that's your guiding star, is your uncertainty".
 
 1. Area. Delineating the project boundary, and the horizontal error in a GPS
    fix. Draws on chapter 1.
-2. Plots. Placing ground plots so a drifting fix still lands in the same cover
-   type, at least one pixel from any other land cover, then sampling them in
-   the field. Draws on chapter 6.
-3. Biomass. Allometry on the measured trees, dry weight and wood density, then
-   prediction between plots from lidar and terrain models, with the lidar ebook
-   and the uncertainty ebook merged in. Draws on chapters 4, 7, 8 and 9.
+2. Field measurement. Placing ground plots so a drifting fix still lands in the
+   same cover type, at least one pixel from any other land cover, measuring
+   tree height in them, and lidar over a grid as an enhanced forest inventory
+   for a large area, the scale of an ART-TREES programme. Draws on chapters 4
+   and 6.
+3. Biomass. Allometry by species, dry weight and wood density, then prediction
+   at scale. The model is calibrated and its hyperparameters tuned against the
+   uncertainty measure, bringing the standard deviation down until the
+   estimate passes the t-test at an acceptable uncertainty. Draws on chapters
+   7, 8 and 9.
 4. Classification. A model trained on the plots with lidar, terrain and
    Sentinel-2, separating forest types and not only forest from non-forest,
    with accuracy assessment. Draws on chapters 2, 10 and 15.
-5. Emissions. The baseline and the crediting period. The model trained today is
-   applied backwards to one image a year, which gives forest area by year.
-   Forest area multiplied by the biomass estimate gives baseline emissions. The
-   author's words were "I just call it emissions", and the subject is not named
-   the cube. Draws on chapters 12 and 17.
+5. Emissions. A time series, one image a year, with the trained model applied
+   backwards. The series is split into baseline emissions and reporting
+   emissions. Deep learning enters here as the method built for a time series.
+   Radar is added only if the optical series is poor. Draws on chapters 12 and
+   17.
 6. Risk. The risk check on the project, where an auditor samples, disturbance
-   from beetle and wildfire, the separation of natural from human disturbance,
-   Verra's deforestation risk index, and intentional and unintentional
-   reversals. It closes on what risk does for the market. Draws on chapter 11,
+   from beetle and wildfire, seen with radar as well as optical imagery, the
+   separation of natural from human disturbance, Verra's deforestation risk
+   index, and intentional and unintentional reversals. Draws on chapter 11,
    chapter 19's brief and `chapter-briefs/risk-and-disaggregation.md`.
-7. Additionality. Whether the carbon would have been kept without the project,
-   taken from the project's side, as what makes a carbon project less
-   attractive as a business than timber forestry. No written material yet.
-8. Net present value. Wood density and dry weight, the supply chain of
-   harvested wood, the 100 year life of the carbon, market fees and log prices
-   by state, and whether the project is still viable at 20 years. No written
-   material yet.
+7. Additionality. A short, market-informed subject. Net present value, the cost
+   of site upkeep, timber markets, carbon credit markets and their price
+   changes over the last ten years. No written material yet.
 
 A short closing chapter adds the errors into one total. Draws on chapter 18.
 
-The author set the book's focus on 9 December 2026 as these margins for error,
-in the words "That's the margins for error that we want the book to focus on".
+Every subject asks the same question, how uncertain the emissions figure is,
+and every reduction makes the credit a more reliable asset for the market.
 
 ## What leaves
 
@@ -99,4 +103,6 @@ the repository root, so there is one copy of every chapter. Render it with
 5. A model applied to earlier years has no ground plots from those years to
    check it against.
 6. Whether the emission factors chapter belongs inside the emissions subject.
+8. The case study site. The author named the Shasta County lidar site as a
+   candidate.
 7. Additionality and net present value use no client project as an example.

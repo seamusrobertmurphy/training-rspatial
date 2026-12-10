@@ -1,8 +1,12 @@
 # Condensed contents
 
-Built on 9 December 2026 from the section headings of the chapter files as they stand. The outline it follows is `condensed-outline.md`. Word counts include code.
+Built on 9 December 2026 from the section headings of the chapter files as they stand, with the parts still to write listed under each subject. The outline it follows is `condensed-outline.md`. Word counts include code.
+
+The book is narrated by an auditor. Uncertainty is the guiding measure in every subject.
 
 ## 1. Area
+
+Where is the project, and how far off can a coordinate be?
 
 ### Identification and correction of positional error in forest carbon project boundaries and points
 
@@ -24,7 +28,9 @@ Built on 9 December 2026 from the section headings of the chapter files as they 
 14. Geoid and Ellipsoid
 15. Exercises
 
-## 2. Plots
+## 2. Field measurement
+
+Are the plots where the map says, and is tree height as accurate as it can be?
 
 ### Designing a field plot network against a complete census: what the next plot buys and what a relocation error destroys
 
@@ -43,22 +49,6 @@ Built on 9 December 2026 from the section headings of the chapter files as they 
 11. Plot Dimensions
 12. Conclusions
 13. Exercises
-14. Open decisions
-
-## 3. Biomass
-
-### Selecting an allometric equation and how model choice propagates into a reported carbon stock
-
-`07-allometry.qmd`, 1,837 words.
-
-1. Indirect Measurement
-2. Equation Form
-3. Equation Selection
-4. Selection Cost
-5. Extrapolation Risk
-6. Generic Equations
-7. Stand Aggregation
-8. Exercises
 
 ### Deriving canopy height from airborne laser scanning: how much is the sensor and how much the analyst
 
@@ -77,7 +67,28 @@ Built on 9 December 2026 from the section headings of the chapter files as they 
 11. Area-Based Inventory
 12. Conclusions
 13. Exercises
-14. Open decisions
+
+Still to write.
+ 
+- Lidar over a grid as an enhanced forest inventory for a large area.
+- The case study site, with Shasta County as a candidate.
+
+## 3. Biomass
+
+How much of the carbon stock is measurement, and how much is the model?
+
+### Selecting an allometric equation and how model choice propagates into a reported carbon stock
+
+`07-allometry.qmd`, 1,837 words.
+
+1. Indirect Measurement
+2. Equation Form
+3. Equation Selection
+4. Selection Cost
+5. Extrapolation Risk
+6. Generic Equations
+7. Stand Aggregation
+8. Exercises
 
 ### Predicting biomass wall to wall from lidar and optical metrics under spatially blocked cross-validation
 
@@ -90,9 +101,16 @@ Built on 9 December 2026 from the section headings of the chapter files as they 
 5. Area of Applicability
 6. Statistical Agreement
 
-Still to write. Scaling biomass from plot to landscape, and the second lidar site in Quebec.
+Still to write.
+ 
+- Dry weight and wood density.
+- Scaling biomass from plot to landscape.
+- Tuning the model against the uncertainty measure until it passes the t-test.
+- The second lidar site in Quebec.
 
 ## 4. Classification
+
+Did the model classify the right area?
 
 ### Reading surface reflectance with Sentinel-2 data: what a spectral index can and cannot support
 
@@ -125,9 +143,14 @@ Still to write. Scaling biomass from plot to landscape, and the second lidar sit
 7. Sample Allocation
 8. Exercises
 
-Still to write. The land cover classifier itself, with forest types.
+Still to write.
+ 
+- The land cover classifier itself, with forest types.
+- Processing corrections that keep the data untainted.
 
 ## 5. Emissions
+
+What were the baseline emissions, and what are the reporting emissions?
 
 ### Building a spatio-temporal data cube from optical records: phenological aliasing and the drifting acquisition date
 
@@ -156,9 +179,16 @@ Still to write. The land cover classifier itself, with forest types.
 6. Jurisdictional Allocation
 7. Exercises
 
-Still to write. The trained model applied backwards, one image a year, and radar for years with no clear optical image.
+Still to write.
+ 
+- The trained model applied backwards, one image a year.
+- Splitting the series into baseline and reporting emissions.
+- Deep learning on the time series.
+- Radar, only if the optical series is poor.
 
 ## 6. Risk
+
+Where is the emissions figure most likely to be wrong, or to be lost?
 
 ### Detecting change and attributing its agent with multispectral time series: bark beetle, wildfire and harvest
 
@@ -173,17 +203,27 @@ Still to write. The trained model applied backwards, one image a year, and radar
 7. Leakage Belts
 8. Exercises
 
-Still to write. The risk check, natural against human disturbance, and intentional and unintentional reversals.
+Still to write.
+ 
+- The risk check and where an auditor samples.
+- Disturbance seen with radar.
+- Natural against human disturbance.
+- Intentional and unintentional reversals.
 
 ## 7. Additionality
 
-Still to write. No material yet.
+Would the carbon have been kept without the project?
 
-## 8. Net present value
-
-Still to write. No material yet.
+Still to write.
+ 
+- Net present value.
+- Cost of site upkeep.
+- Timber markets and carbon credit markets.
+- Price changes over the last ten years.
 
 ## Closing. Uncertainty
+
+What is the total uncertainty, and is the inventory reproducible?
 
 ### Quantifying uncertainty and its cost: Monte Carlo propagation, registry deductions and the limits of a short record
 
@@ -200,5 +240,9 @@ Still to write. No material yet.
 9. Reported and Adjusted
 10. Registry Deductions
 11. Exercises
+
+Still to write.
+ 
+- Quality control in the field and in processing.
 
 Total written, 39,499 words across eleven chapters.
