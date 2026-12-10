@@ -64,7 +64,14 @@ named. In his words, "that's your guiding star, is your uncertainty".
    emissions. Deep learning enters here as the method built for a time series.
    Radar is added only if the optical series is poor. Draws on chapters 12 and
    17.
-6. Risk. One chapter, in the order the author gave on 9 December 2026. It
+6. Additionality. Placed directly after emissions. A short, market-informed subject at the opposite end from
+   risk, asking how a financially informed project is evaluated. Its worked
+   example of net present value sets the price of carbon per tonne over recent
+   years against the price of wood. Net present value, the cost
+   of site upkeep, timber markets, carbon credit markets and their price
+   changes over the last ten years. No written material yet.
+7. Risk. The last subject, placed there by the author on 9 December 2026. One
+   chapter. It
    introduces the tools of a risk check and where an auditor samples. It then
    detects disturbance and canopy change, and follows large wildfires and
    megafires through projects as events of potential reversal. That leads to
@@ -79,12 +86,6 @@ named. In his words, "that's your guiding star, is your uncertainty".
    11, chapter 19's brief and `chapter-briefs/risk-and-disaggregation.md`,
    which already records the reversal risk rating that sets a buffer account
    contribution.
-7. Additionality. A short, market-informed subject at the opposite end from
-   risk, asking how a financially informed project is evaluated. Its worked
-   example of net present value sets the price of carbon per tonne over recent
-   years against the price of wood. Net present value, the cost
-   of site upkeep, timber markets, carbon credit markets and their price
-   changes over the last ten years. No written material yet.
 
 A short closing chapter adds the errors into one total. Draws on chapter 18.
 

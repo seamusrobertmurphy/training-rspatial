@@ -186,35 +186,7 @@ Still to write.
 - Deep learning on the time series.
 - Radar, only if the optical series is poor.
 
-## 6. Risk
-
-Where is the emissions figure most likely to be wrong, or to be lost?
-
-### Detecting change and attributing its agent with multispectral time series: bark beetle, wildfire and harvest
-
-`11-disturbance-risk.qmd`, 3,036 words.
-
-1. Disturbance Screening
-2. Spectral Indices
-3. Threshold Selection
-4. Composite Construction
-5. Agent Attribution
-6. Risk Mapping
-7. Leakage Belts
-8. Exercises
-
-Still to write.
- 
-1. The tools of a risk check, and where an auditor samples.
-2. Disturbance and canopy change detection.
-3. Large wildfires and megafires as events of potential reversal.
-4. Projects that cannot stay above their baseline, and feasible disturbance baselines.
-5. Buffer pools, and whether the contribution is priced to cover the loss.
-6. The IPCC disaggregation method, briefly, with one graph and its theory.
-7. The deforestation risk index of VM0048.
-8. Biotic risk from beetles in a time series.
-
-## 7. Additionality
+## 6. Additionality
 
 Would the carbon have been kept without the project?
 
@@ -224,6 +196,32 @@ Still to write.
 - Cost of site upkeep.
 - Timber markets and carbon credit markets.
 - Price changes over the last ten years.
+
+## 7. Risk
+
+Where is the emissions figure most likely to be wrong, or to be lost?
+
+### Detecting change and attributing its agent with multispectral time series: bark beetle, wildfire and harvest
+
+`11-disturbance-risk.qmd`, 3,036 words. Sections marked to write are planned and are described, not titled.
+
+1. The risk check, and how it decides where an auditor samples. To write.
+2. Disturbance Screening
+3. Spectral Indices
+4. Threshold Selection
+5. Composite Construction
+6. Radar for disturbance under cloud. To write.
+7. Agent Attribution
+8. Biotic risk, with beetles followed through a time series. To write.
+9. Large wildfires and megafires as events of potential reversal. To write.
+10. Intentional and unintentional reversals. To write.
+11. Natural against human disturbance, the IPCC method in brief, with one graph and its theory. To write.
+12. Feasible disturbance baselines, and projects that cannot stay above their baseline. To write.
+13. Buffer pools, and whether a contribution is priced to cover the loss. To write.
+14. Risk Mapping
+15. Leakage Belts
+16. What risk does for the market, and the credit as a reliable asset. To write.
+17. Exercises
 
 ## Closing. Uncertainty
 
