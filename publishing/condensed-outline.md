@@ -138,6 +138,8 @@ the repository root, so there is one copy of every chapter. Render it with
    soils, as the author proposed on 9 December 2026. Chapter 12 already has a
    Tier 1 fire section, and chapter 16 on emission factors holds the tiers.
 7. Additionality and net present value use no client project as an example.
-8. The case study site. On 9 December 2026 the author leaned to Shasta County,
-   northern California, as the focus, because a site in the western United
-   States suits the collaboration. Not yet final.
+8. The case study site. Shasta County has lidar and no tree inventory. The
+   author's lidar ebook simulates its plots there, saying "no public field
+   inventory plots accompany" the lidar. On 9 December 2026 the author chose
+   the ForestGEO plot for measured trees and the lidar ebook, `lidar-forestry`,
+   as the source of the lidar processing material.
