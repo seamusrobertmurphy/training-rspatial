@@ -23,6 +23,10 @@ The book is written in R and Python, tied to neither. Set by the author on
 9 December 2026 in the words "The book will be R and Python, so like agnostic".
 Every chunk in the chapters as they stand is R.
 
+In the web edition each example carries its Python version as a toggle beside
+the R one, so a reader switches between the two. Quarto does this with a
+tabset, and a shared group name switches every example on the page at once.
+
 ## The narrative
 
 The story is told by an auditor. Set by the author on 9 December 2026 in the
