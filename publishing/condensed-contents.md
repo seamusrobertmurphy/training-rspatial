@@ -1,8 +1,10 @@
 # Condensed contents
 
-Built on 9 December 2026 from the section headings of the chapter files as they stand, with the parts still to write listed under each subject. The outline it follows is `condensed-outline.md`. Word counts include code.
+Built on 9 December 2026 and updated on 10 December 2026 from the section headings of the chapter files as they stand, with the parts still to write listed under each subject. The outline it follows is `condensed-outline.md`. Word counts include code.
 
-The book is narrated by an auditor. Uncertainty is the guiding measure in every subject.
+The book is narrated by an auditor. Uncertainty is the guiding measure in every subject. Every worked example is given in R and Python, with a toggle between the two in the web edition.
+
+The worked examples use three public sites. The ForestGEO plot in Virginia has every stem mapped under lidar. Rondonia, Brazil, from the `sitsdata` package, carries classification and the time series. NEON's Soaproot Saddle site in California's Sierra Nevada, under review, has 37 permanent plots and 3,953 tagged plants in 35 species, inside lidar flown in 2019, 2021 and 2023, around the Creek Fire of September 2020.
 
 ## 1. Area
 
@@ -70,8 +72,9 @@ Are the plots where the map says, and is tree height as accurate as it can be?
 
 Still to write.
  
+- Lidar processing from the author's lidar ebook, `lidar-forestry`.
 - Lidar over a grid as an enhanced forest inventory for a large area.
-- The case study site, with Shasta County as a candidate.
+- NEON permanent plots at Soaproot Saddle, with species and mapped stems under lidar.
 
 ## 3. Biomass
 
@@ -103,10 +106,10 @@ How much of the carbon stock is measurement, and how much is the model?
 
 Still to write.
  
+- Species equations against generic equations, with Jenkins and colleagues in California and Chave and colleagues in the tropics.
 - Dry weight and wood density.
 - Scaling biomass from plot to landscape.
 - Tuning the model against the uncertainty measure until it passes the t-test.
-- The second lidar site in Quebec.
 
 ## 4. Classification
 
@@ -251,6 +254,7 @@ Still to write.
  
 - Uncertainty as the measure carried through allometry, emissions, additionality and risk.
 - The deduction a project pays for uncertainty.
+- Monte Carlo simulation of the total error.
 - Natural variability, and how an ecosystem swings from year to year.
 - Quality control in the field and in processing.
 - Version control.
