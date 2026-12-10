@@ -209,6 +209,8 @@ Still to write.
 - Disturbance seen with radar.
 - Natural against human disturbance.
 - Intentional and unintentional reversals.
+- Feasible disturbance baselines.
+- Buffer pools, and pricing a buffer pool contribution.
 
 ## 7. Additionality
 
