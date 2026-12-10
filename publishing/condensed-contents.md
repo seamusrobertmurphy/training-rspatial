@@ -185,6 +185,7 @@ Still to write.
 - Splitting the series into baseline and reporting emissions.
 - Deep learning on the time series.
 - Radar, only if the optical series is poor.
+- IPCC Tier 1 emissions for wildfire and for soils, drawing on the emission factors chapter.
 
 ## 6. Additionality
 

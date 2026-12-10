@@ -134,7 +134,10 @@ the repository root, so there is one copy of every chapter. Render it with
    text reads without any crediting standard.
 5. A model applied to earlier years has no ground plots from those years to
    check it against.
-6. Whether the emission factors chapter belongs inside the emissions subject.
+6. The emissions subject takes IPCC Tier 1 emissions for wildfire and for
+   soils, as the author proposed on 9 December 2026. Chapter 12 already has a
+   Tier 1 fire section, and chapter 16 on emission factors holds the tiers.
 7. Additionality and net present value use no client project as an example.
-8. The case study site. The author named the Shasta County lidar site as a
-   candidate.
+8. The case study site. On 9 December 2026 the author leaned to Shasta County,
+   northern California, as the focus, because a site in the western United
+   States suits the collaboration. Not yet final.
