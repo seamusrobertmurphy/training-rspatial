@@ -205,12 +205,14 @@ Where is the emissions figure most likely to be wrong, or to be lost?
 
 Still to write.
  
-- The risk check and where an auditor samples.
-- Disturbance seen with radar.
-- Natural against human disturbance.
-- Intentional and unintentional reversals.
-- Feasible disturbance baselines.
-- Buffer pools, and pricing a buffer pool contribution.
+1. The tools of a risk check, and where an auditor samples.
+2. Disturbance and canopy change detection.
+3. Large wildfires and megafires as events of potential reversal.
+4. Projects that cannot stay above their baseline, and feasible disturbance baselines.
+5. Buffer pools, and whether the contribution is priced to cover the loss.
+6. The IPCC disaggregation method, briefly, with one graph and its theory.
+7. The deforestation risk index of VM0048.
+8. Biotic risk from beetles in a time series.
 
 ## 7. Additionality
 
