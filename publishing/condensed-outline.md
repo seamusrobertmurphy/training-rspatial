@@ -143,3 +143,6 @@ the repository root, so there is one copy of every chapter. Render it with
    inventory plots accompany" the lidar. On 9 December 2026 the author chose
    the ForestGEO plot for measured trees and the lidar ebook, `lidar-forestry`,
    as the source of the lidar processing material.
+   He added Rondonia, from the `sitsdata` package, for classification and the
+   time series. Three sites in all, ForestGEO in Virginia, Shasta County in
+   California and Rondonia in Brazil.
