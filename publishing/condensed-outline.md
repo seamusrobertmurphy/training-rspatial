@@ -64,7 +64,9 @@ named. In his words, "that's your guiding star, is your uncertainty".
    emissions. Deep learning enters here as the method built for a time series.
    Radar is added only if the optical series is poor. Draws on chapters 12 and
    17.
-6. Additionality. Placed directly after emissions. A short, market-informed subject at the opposite end from
+6. Additionality. Placed directly after emissions. Net present value is used
+   as a fair estimate of what a project is worth today, which is how a sound
+   valuation strengthens the market. A short, market-informed subject at the opposite end from
    risk, asking how a financially informed project is evaluated. Its worked
    example of net present value sets the price of carbon per tonne over recent
    years against the price of wood. Net present value, the cost
@@ -87,7 +89,10 @@ named. In his words, "that's your guiding star, is your uncertainty".
    which already records the reversal risk rating that sets a buffer account
    contribution.
 
-8. Uncertainty. The final chapter, set by the author on 9 December 2026. Monte
+8. Uncertainty. The final chapter, set by the author on 9 December 2026. It
+   closes the book as the tool carried through allometry, emissions,
+   additionality and risk, and covers the deduction a project pays for
+   uncertainty. Monte
    Carlo simulation adds the errors into one total, set against natural
    variability, the way an ecosystem swings from year to year. It closes on
    quality control and version control. Draws on chapter 18 and appendix A2.

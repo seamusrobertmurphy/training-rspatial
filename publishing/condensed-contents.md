@@ -193,7 +193,9 @@ Would the carbon have been kept without the project?
 Still to write.
  
 - Net present value, with the price of carbon per tonne set against the price of wood over recent years.
-- Cost of site upkeep.
+- Cost of managing the site.
+- Net present value as a fair estimate of what the project is worth today.
+- What a sound valuation does for the market.
 - Timber markets and carbon credit markets.
 - Price changes over the last ten years.
 
@@ -218,10 +220,11 @@ Where is the emissions figure most likely to be wrong, or to be lost?
 11. Natural against human disturbance, the IPCC method in brief, with one graph and its theory. To write.
 12. Feasible disturbance baselines, and projects that cannot stay above their baseline. To write.
 13. Buffer pools, and whether a contribution is priced to cover the loss. To write.
-14. Risk Mapping
+14. Risk Mapping, with deforestation risk indexes
 15. Leakage Belts
-16. What risk does for the market, and the credit as a reliable asset. To write.
-17. Exercises
+16. The risk rating a project accepts, and uncertainty as a penalty that rewards its own reduction. To write.
+17. What risk does for the market, and the credit as a reliable asset. To write.
+18. Exercises
 
 ## 8. Uncertainty
 
@@ -245,6 +248,8 @@ What is the total uncertainty, and is the inventory reproducible?
 
 Still to write.
  
+- Uncertainty as the measure carried through allometry, emissions, additionality and risk.
+- The deduction a project pays for uncertainty.
 - Natural variability, and how an ecosystem swings from year to year.
 - Quality control in the field and in processing.
 - Version control.
