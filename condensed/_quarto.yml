@@ -1,0 +1,77 @@
+project:
+  type: book
+
+book:
+  title: "Remote Sensing for Forest Carbon Accounting"
+  subtitle: "Condensed outline, working draft"
+  author:
+    - name: Murphy, S
+      orcid: 0000-0002-1792-0351
+  date: last-modified
+
+  chapters:
+    - index.qmd
+    - part: "Area"
+      chapters:
+        - 01-positional-accuracy.qmd
+    - part: "Plots"
+      chapters:
+        - 06-plot-design.qmd
+    - part: "Biomass"
+      chapters:
+        - 07-allometry.qmd
+        - 04-airborne-laser.qmd
+        - 09-calibration-validation.qmd
+    - part: "Classification"
+      chapters:
+        - 02-reflectance.qmd
+        - 15-activity-data.qmd
+    - part: "Emissions"
+      chapters:
+        - 12-time-series.qmd
+        - 17-baseline-modelling.qmd
+    - part: "Risk"
+      chapters:
+        - 11-disturbance-risk.qmd
+    - part: "Uncertainty"
+      chapters:
+        - 18-uncertainty.qmd
+
+  appendices:
+    - references/index.qmd
+
+bibliography: references/references.bib
+csl: references/apa.csl
+citeproc: true
+
+number-sections: true
+
+execute:
+  error: true
+  freeze: auto
+
+format:
+  html:
+    toc: true
+    number-sections: true
+    toc-depth: 3
+    theme:
+      - styles.scss
+      - default
+    code-fold: false
+    code-overflow: wrap
+    df-print: kable
+
+  docx:
+    toc: true
+    number-sections: true
+    highlight-style: github
+    reference-doc: ./references/style-formal.docx
+    df-print: kable
+
+engine: knitr
+
+knitr:
+  opts_chunk:
+    collapse: true
+    comment: "#>"

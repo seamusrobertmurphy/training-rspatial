@@ -117,3 +117,10 @@ scripts/
 
 # Stray R plot output
 Rplots.pdf
+
+# Condensed book project, built from links to the chapter files at the root
+/condensed/_book/
+/condensed/_freeze/
+/condensed/.quarto/
+
+**/*.quarto_ipynb
