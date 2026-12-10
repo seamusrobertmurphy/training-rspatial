@@ -67,8 +67,13 @@ named. In his words, "that's your guiding star, is your uncertainty".
 6. Risk. The risk check on the project, where an auditor samples, disturbance
    from beetle and wildfire, seen with radar as well as optical imagery, the
    separation of natural from human disturbance, Verra's deforestation risk
-   index, and intentional and unintentional reversals. Draws on chapter 11,
-   chapter 19's brief and `chapter-briefs/risk-and-disaggregation.md`.
+   index, and intentional and unintentional reversals. It then takes up
+   buffer pools and feasible disturbance baselines, and how the price of a
+   buffer pool contribution can be evaluated financially and quantitatively.
+   The author placed this on 9 December 2026 in the words "that's not
+   additionality, that's risk". Draws on chapter 11, chapter 19's brief and
+   `chapter-briefs/risk-and-disaggregation.md`, which already records the
+   reversal risk rating that sets a buffer account contribution.
 7. Additionality. A short, market-informed subject. Net present value, the cost
    of site upkeep, timber markets, carbon credit markets and their price
    changes over the last ten years. No written material yet.
