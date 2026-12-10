@@ -114,6 +114,7 @@ research/
 05.scripts/
 05.tasks/
 scripts/
+tasks/
 
 # Stray R plot output
 Rplots.pdf
