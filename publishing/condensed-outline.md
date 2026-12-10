@@ -38,7 +38,7 @@ The book follows the order in which a project developer builds an inventory,
 from the boundary to the credit, and each step is also what a verifier checks.
 Set by the author on 9 December 2026, who called it "a full stack".
 
-## Seven subjects
+## Eight subjects
 
 Revised late on 9 December 2026 from the author's dictation. Net present value
 moved inside additionality, radar moved to risk, and the guiding measure was
@@ -87,7 +87,10 @@ named. In his words, "that's your guiding star, is your uncertainty".
    which already records the reversal risk rating that sets a buffer account
    contribution.
 
-A short closing chapter adds the errors into one total. Draws on chapter 18.
+8. Uncertainty. The final chapter, set by the author on 9 December 2026. Monte
+   Carlo simulation adds the errors into one total, set against natural
+   variability, the way an ecosystem swings from year to year. It closes on
+   quality control and version control. Draws on chapter 18 and appendix A2.
 
 Every subject asks the same question, how uncertain the emissions figure is,
 and every reduction makes the credit a more reliable asset for the market.
