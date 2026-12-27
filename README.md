@@ -1,5 +1,7 @@
 # Remote Sensing for Forest Carbon Accounting
 
+The book continues in [remote-sensing-forest-carbon](https://github.com/seamusrobertmurphy/remote-sensing-forest-carbon). This repository is no longer updated.
+
 **Applications of Lidar, Radar and Optical Data in Forest Mensuration, Landscape Monitoring and Greenhouse Gas Inventory**
 
 A practical course in remote sensing, forest mensuration and applied statistics for forest carbon measurement and
